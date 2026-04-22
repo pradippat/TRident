@@ -1,0 +1,2 @@
+# TRident
+personal ai agent 
