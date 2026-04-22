@@ -1,0 +1,4 @@
+# Secrets and build artifacts
+.env
+node_modules/
+dist/
